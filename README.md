@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Todo CLI
 
 A simple command-line todo list manager built in Rust.  
@@ -88,6 +87,3 @@ Industry-standard CLI design (Clap-based commands).
 Real-world persistence (Serde + JSON).
 
 It’s a great beginner-to-intermediate Rust project that mimics tools companies build internally for task automation.
-=======
-# todo_cli
->>>>>>> c8485d6fb1045a34e084ee2d24cbd0939e2e90ad
